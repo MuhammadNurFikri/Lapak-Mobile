@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Zap, Search } from 'lucide-react';
+import { Menu, X, Zap, Search, History } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 export default function Navbar({ onSearch }: { onSearch?: (query: string) => void }) {
@@ -23,6 +23,8 @@ export default function Navbar({ onSearch }: { onSearch?: (query: string) => voi
   const navLinks = [
     { name: 'Home', href: '#' },
     { name: 'Produk', href: '#products' },
+    { name: 'List Harga', href: '#pricelist' },
+    { name: 'Riwayat', href: '#history', icon: History },
     { name: 'Tentang Kami', href: '#about' },
     { name: 'Artikel', href: '#articles' },
     { name: 'FAQ', href: '#faq' },
@@ -72,8 +74,13 @@ export default function Navbar({ onSearch }: { onSearch?: (query: string) => voi
                     <a
                       key={link.name}
                       href={link.href}
-                      className="text-sm font-medium text-gray-300 hover:text-primary transition-colors"
+                      className={`text-sm font-medium transition-colors flex items-center gap-1.5 ${
+                        link.name === 'Riwayat' 
+                          ? 'px-4 py-2 bg-primary/10 text-primary rounded-full hover:bg-primary/20' 
+                          : 'text-gray-300 hover:text-primary'
+                      }`}
                     >
+                      {link.icon && <link.icon className="w-4 h-4" />}
                       {link.name}
                     </a>
                   ))}

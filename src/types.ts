@@ -23,3 +23,13 @@ export interface FAQItem {
   question: string;
   answer: string;
 }
+
+export interface Order {
+  id: string;
+  productId: string;
+  productName: string;
+  packageName: string;
+  price: string;
+  date: string;
+  status: 'Pending' | 'Success' | 'Processing';
+}

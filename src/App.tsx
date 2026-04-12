@@ -1,11 +1,14 @@
 import { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Search, Filter, Star, ChevronDown, ChevronUp, CheckCircle2, Zap, Shield, FileText, BookOpen, X } from 'lucide-react';
+import { Toaster } from 'sonner';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ProductCard from './components/ProductCard';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
+import OrderHistory from './components/OrderHistory';
+import PriceList from './components/PriceList';
 import { ALL_PRODUCTS, TESTIMONIALS, FAQS } from './constants';
 import { Category } from './types';
 
@@ -96,6 +99,10 @@ export default function App() {
             )}
           </div>
         </section>
+        
+        <OrderHistory />
+        
+        <PriceList />
 
         {/* Payment Methods Section */}
         <section className="py-16 bg-dark border-y border-white/5">
@@ -372,6 +379,7 @@ export default function App() {
 
       <Footer />
       <WhatsAppButton />
+      <Toaster position="top-center" expand={false} richColors theme="dark" />
     </div>
   );
 }

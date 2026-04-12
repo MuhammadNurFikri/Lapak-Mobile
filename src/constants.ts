@@ -10,10 +10,16 @@ export const GAMES: Product[] = [
     image: 'https://vip-reseller.co.id/library/assets/images/product/ML_A-01.webp',
     isBestSeller: true,
     packages: [
-      { name: '86 Diamonds', price: 'Rp 20.000' },
-      { name: '172 Diamonds', price: 'Rp 40.000' },
-      { name: '257 Diamonds', price: 'Rp 60.000' },
-      { name: '706 Diamonds', price: 'Rp 160.000' },
+      { name: '19 Diamonds (17 + 2 Bonus)', price: 'Rp 6.296' },
+      { name: '59 Diamonds (53 + 6 Bonus)', price: 'Rp 17.401' },
+      { name: '1x Weekly Diamond Pass', price: 'Rp 29.967' },
+      { name: '170 Diamonds (154 + 16 Bonus)', price: 'Rp 49.279' },
+      { name: '384 Diamonds (336 + 48 Bonus)', price: 'Rp 110.807' },
+      { name: '716 Diamonds (637 + 79 Bonus)', price: 'Rp 196.780' },
+      { name: '792 Diamonds (707 + 85 Bonus)', price: 'Rp 215.989' },
+      { name: '1000 Diamonds (887 + 113 Bonus)', price: 'Rp 259.091' },
+      { name: '1220 Diamonds (1083 + 138 Bonus)', price: 'Rp 320.281' },
+      { name: '2010 Diamonds (1708 + 302 Bonus)', price: 'Rp 498.742' },
     ]
   },
   {
@@ -23,9 +29,15 @@ export const GAMES: Product[] = [
     image: 'https://vip-reseller.co.id/library/assets/images/product/honor-of-kings.webp',
     isBestSeller: true,
     packages: [
-      { name: '80 Tokens', price: 'Rp 15.000' },
-      { name: '240 Tokens', price: 'Rp 45.000' },
-      { name: '400 Tokens', price: 'Rp 75.000' },
+      { name: '80 Tokens', price: 'Rp 14.700' },
+      { name: '240 Tokens', price: 'Rp 42.901' },
+      { name: '400 Tokens', price: 'Rp 71.586' },
+      { name: '560 Tokens', price: 'Rp 100.502' },
+      { name: '800 Tokens', price: 'Rp 143.477' },
+      { name: '1200 Tokens', price: 'Rp 215.204' },
+      { name: '2400 Tokens', price: 'Rp 434.594' },
+      { name: '4000 Tokens', price: 'Rp 724.400' },
+      { name: '8000 Tokens', price: 'Rp 1.431.748' },
     ]
   },
   {
@@ -34,9 +46,12 @@ export const GAMES: Product[] = [
     category: 'Game',
     image: 'https://vip-reseller.co.id/library/assets/images/game/pointblank.jpg',
     packages: [
-      { name: '1.200 PB Cash', price: 'Rp 10.000' },
-      { name: '2.400 PB Cash', price: 'Rp 20.000' },
-      { name: '6.000 PB Cash', price: 'Rp 50.000' },
+      { name: '1200 PB Cash', price: 'Rp 8.979' },
+      { name: '2400 PB Cash', price: 'Rp 17.958' },
+      { name: '6000 PB Cash', price: 'Rp 44.895' },
+      { name: '12000 PB Cash', price: 'Rp 89.781' },
+      { name: '36000 PB Cash', price: 'Rp 268.728' },
+      { name: '60000 PB Cash', price: 'Rp 447.864' },
     ]
   },
   {
@@ -45,9 +60,22 @@ export const GAMES: Product[] = [
     category: 'Game',
     image: 'https://vip-reseller.co.id/library/assets/images/game/pubgm-a-icon.jpg',
     packages: [
-      { name: '60 UC', price: 'Rp 15.000' },
-      { name: '325 UC', price: 'Rp 75.000' },
-      { name: '660 UC', price: 'Rp 150.000' },
+      { name: '60 UC', price: 'Rp 15.793' },
+      { name: '120 UC (120 + 0)', price: 'Rp 30.680' },
+      { name: '385 UC (360 + 25)', price: 'Rp 89.040' },
+      { name: '445 UC (420 + 25)', price: 'Rp 103.880' },
+      { name: '720 UC (600 + 120)', price: 'Rp 163.240' },
+      { name: '660 UC', price: 'Rp 157.855' },
+      { name: '1320 UC (1200 + 120)', price: 'Rp 296.800' },
+      { name: '1860 UC (1560 + 300)', price: 'Rp 385.840' },
+      { name: '1800 UC', price: 'Rp 394.596' },
+      { name: '2125 UC (1800 + 325)', price: 'Rp 445.200' },
+      { name: '2460 UC (2100 + 360)', price: 'Rp 519.400' },
+      { name: '3850 UC (3000 + 850)', price: 'Rp 742.000' },
+      { name: '3850 UC', price: 'Rp 789.167' },
+      { name: '3925 UC (3300 + 625)', price: 'Rp 816.200' },
+      { name: '8100 UC (6000 + 2100)', price: 'Rp 1.484.000' },
+      { name: '8100 UC', price: 'Rp 1.610.247' },
     ]
   },
   {
@@ -57,9 +85,25 @@ export const GAMES: Product[] = [
     image: 'https://vip-reseller.co.id/library/assets/images/product/free-fire.webp',
     isBestSeller: true,
     packages: [
-      { name: '70 Diamonds', price: 'Rp 10.000' },
-      { name: '140 Diamonds', price: 'Rp 20.000' },
-      { name: '355 Diamonds', price: 'Rp 50.000' },
+      { name: '120 Diamonds', price: 'Rp 15.845' },
+      { name: 'Membership Mingguan Lite', price: 'Rp 16.933' },
+      { name: '130 Diamonds', price: 'Rp 17.680' },
+      { name: '140 Diamonds', price: 'Rp 18.200' },
+      { name: '145 Diamonds', price: 'Rp 19.098' },
+      { name: '210 Diamonds', price: 'Rp 27.870' },
+      { name: 'Membership Mingguan', price: 'Rp 28.259' },
+      { name: '250 Diamonds', price: 'Rp 32.783' },
+      { name: '260 Diamonds', price: 'Rp 34.363' },
+      { name: '2400 Diamonds', price: 'Rp 306.664' },
+      { name: '3000 Diamonds', price: 'Rp 383.555' },
+      { name: '3310 Diamonds', price: 'Rp 422.944' },
+      { name: '4450 Diamonds', price: 'Rp 564.506' },
+      { name: '4800 Diamonds', price: 'Rp 610.376' },
+      { name: '6900 Diamonds', price: 'Rp 873.441' },
+      { name: '7650 Diamonds', price: 'Rp 965.819' },
+      { name: '8010 Diamonds', price: 'Rp 1.010.838' },
+      { name: '36500 Diamonds', price: 'Rp 4.667.441' },
+      { name: '73100 Diamonds', price: 'Rp 9.345.072' },
     ]
   },
   {
@@ -68,8 +112,17 @@ export const GAMES: Product[] = [
     category: 'Game',
     image: 'https://vip-reseller.co.id/library/assets/images/game/valorant-new.jpg',
     packages: [
-      { name: '475 Points', price: 'Rp 50.000' },
-      { name: '1000 Points', price: 'Rp 100.000' },
+      { name: '475 Points', price: 'Rp 53.019' },
+      { name: '1475 Points', price: 'Rp 159.057' },
+      { name: '2525 Points', price: 'Rp 265.096' },
+      { name: '3050 Points', price: 'Rp 318.115' },
+      { name: '3650 Points', price: 'Rp 368.295' },
+      { name: '4125 Points', price: 'Rp 421.314' },
+      { name: '4650 Points', price: 'Rp 474.333' },
+      { name: '5825 Points', price: 'Rp 582.265' },
+      { name: '6350 Points', price: 'Rp 635.284' },
+      { name: '7400 Points', price: 'Rp 741.322' },
+      { name: '9000 Points', price: 'Rp 897.540' },
     ]
   },
   {
@@ -78,9 +131,13 @@ export const GAMES: Product[] = [
     category: 'Game',
     image: 'https://vip-reseller.co.id/library/assets/images/product/genshin-impact.webp',
     packages: [
-      { name: '60 Genesis Crystals', price: 'Rp 15.000' },
-      { name: '300 Genesis Crystals', price: 'Rp 75.000' },
-      { name: 'Blessing of the Welkin Moon', price: 'Rp 75.000' },
+      { name: '60 Genesis Crystals', price: 'Rp 10.818' },
+      { name: '300+30 Genesis Crystals', price: 'Rp 54.404' },
+      { name: 'Blessing Of The Welkin Moon 2x', price: 'Rp 113.263' },
+      { name: 'Blessing Of The Welkin Moon 4x', price: 'Rp 226.526' },
+      { name: '1980+260 Genesis Crystals', price: 'Rp 350.345' },
+      { name: '3280+600 Genesis Crystals', price: 'Rp 574.735' },
+      { name: '6480+1600 Genesis Crystals', price: 'Rp 1.100.474' },
     ]
   },
   {
@@ -89,9 +146,15 @@ export const GAMES: Product[] = [
     category: 'Game',
     image: 'https://cdn1.codashop.com/S/content/mobile/images/product-tiles/codmobile_tile.jpg',
     packages: [
-      { name: '31 CP', price: 'Rp 5.000' },
-      { name: '62 CP', price: 'Rp 10.000' },
-      { name: '127 CP', price: 'Rp 20.000' },
+      { name: '63 CP', price: 'Rp 9.377' },
+      { name: '321 CP', price: 'Rp 46.371' },
+      { name: '645 CP', price: 'Rp 92.818' },
+      { name: '1373 CP', price: 'Rp 185.405' },
+      { name: '2060 CP', price: 'Rp 278.094' },
+      { name: '2750 CP', price: 'Rp 358.257' },
+      { name: '3564 CP', price: 'Rp 463.472' },
+      { name: '7656 CP', price: 'Rp 926.919' },
+      { name: '15312 CP', price: 'Rp 2.024.165' },
     ]
   },
   {
@@ -100,8 +163,14 @@ export const GAMES: Product[] = [
     category: 'Game',
     image: 'https://vip-reseller.co.id/library/assets/images/game/honkai-impact-3.png',
     packages: [
-      { name: '60 Oneiric Shards', price: 'Rp 15.000' },
-      { name: '300 Oneiric Shards', price: 'Rp 75.000' },
+      { name: '60 Oneiric Shard', price: 'Rp 10.987' },
+      { name: 'Express Supply Pass', price: 'Rp 54.337' },
+      { name: '300 + 30 Oneiric Shard', price: 'Rp 54.794' },
+      { name: 'Express Supply Pass x 2', price: 'Rp 108.335' },
+      { name: 'Express Supply Pass x 3', price: 'Rp 162.502' },
+      { name: '980 + 110 Oneiric Shard', price: 'Rp 169.470' },
+      { name: 'Express Supply Pass x 4', price: 'Rp 216.671' },
+      { name: '1280 + 140 Oneiric Shard', price: 'Rp 224.265' },
     ]
   },
   {
@@ -110,8 +179,17 @@ export const GAMES: Product[] = [
     category: 'Game',
     image: 'https://vip-reseller.co.id/library/assets/images/product/fc-mobile.jpg',
     packages: [
-      { name: '100 FC Points', price: 'Rp 15.000' },
-      { name: '500 FC Points', price: 'Rp 75.000' },
+      { name: '40 FC POINTS', price: 'Rp 6.325' },
+      { name: '39 Silver', price: 'Rp 6.325' },
+      { name: '100 FC POINTS', price: 'Rp 15.570' },
+      { name: '99 Silver', price: 'Rp 15.570' },
+      { name: '520 FC POINTS', price: 'Rp 76.878' },
+      { name: '499 Silver', price: 'Rp 76.878' },
+      { name: '1070 FC POINTS', price: 'Rp 154.729' },
+      { name: '999 Silver', price: 'Rp 154.729' },
+      { name: '2200 FC POINTS', price: 'Rp 320.162' },
+      { name: '1999 Silver', price: 'Rp 320.162' },
+      { name: '5750 FC POINTS', price: 'Rp 777.535' },
     ]
   },
   {
